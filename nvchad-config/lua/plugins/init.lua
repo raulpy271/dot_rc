@@ -26,6 +26,8 @@ return {
         vim.keymap.set('n', '<leader>gb', function() gitsigns.blame_line( { full = true }) end, { buffer = bufnr, desc = "Blame line with full commit"})
         vim.keymap.set('n', '<leader>gt', gitsigns.toggle_current_line_blame, { buffer = bufnr, desc = "Toggle current line blame"})
         vim.keymap.set('n', '<leader>gf', gitsigns.blame, { buffer = bufnr, desc = "Blame full file"})
+        vim.keymap.set('n', '[c', gitsigns.prev_hunk, { buffer = bufnr, desc = "Previus git hunk"})
+        vim.keymap.set('n', ']c', gitsigns.next_hunk, { buffer = bufnr, desc = "Next git hunk"})
       end
     }
   }
